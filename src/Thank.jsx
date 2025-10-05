@@ -42,22 +42,6 @@ const Thank = () => {
             I truly appreciate your visit.
           </p>
         </div>
-
-        {/* Plant Model on Right */}
-        <div className='ml-[20%] '>
-          <model-viewer
-            src="/models/plant.glb"
-            auto-rotate
-            camera-controls
-            alt="Plant 3D Model"
-            background-color="#FFFFFF"
-            style={{
-              width: '600px',
-              height: '450px',
-              objectFit: 'contain',
-            }}
-          ></model-viewer>
-        </div>
       </div>
     </div>
     </motion.div>

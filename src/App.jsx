@@ -7,8 +7,10 @@ import Skills from "./Skills";
 import Project from "./Project";
 import Contact from "./Contact";
 import Thank from "./Thank";
+import Experience from "./Experience";
+import CodingAchievements from "./components/CodingAchievements";
 
-;
+
 //import Cube from "./Cube";
 //import Cube from "./components/Cube";
 
@@ -29,6 +31,8 @@ function App() {
           <Route path="/skills" element={<Skills />} />
           <Route path="/project" element={<Project />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/experience" element={<Experience />} />
+           <Route path="/acheivement" element={<CodingAchievements/>} />
           <Route path="/thank" element={<Thank />} />
         </Routes>
       </div>
